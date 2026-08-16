@@ -1,0 +1,11 @@
+[project]
+name = "dsa"
+version = "0.1.0"
+description = "Solving the DSA to develop the brain power and became confident"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.0",
+    "networkx>=3.6.1",
+    "numpy>=2.5.0",
+]
